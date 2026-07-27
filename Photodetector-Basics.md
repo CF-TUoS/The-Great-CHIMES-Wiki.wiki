@@ -1,4 +1,4 @@
-**Photodiodes**
+## Photodiodes
 
 A photodiode (PD) is a semiconductor which utilizes the photoelectric effect to generate a current when photons with a sufficient energy level interact with the device, where the energy of a given photon is dependent on its wavelength. 
 The relationship between photon energy and wavelength is E = hc/λ, where E is the photon energy, h is Planck’s constant, c is the speed of light, and λ is wavelength. 
@@ -9,14 +9,14 @@ Consequently, the dark current is also heavily temperature-dependent and can bec
 
 Similar to other types of diodes, PDs also have a maximum reverse bias voltage they can withstand before they begin to conduct large reverse leakage currents. Exceeding this breakdown voltage causes large reverse currents to flow if not externally limited, and can damage the device if not properly controlled.
 
-**APDs**
+## APDs
 
 An avalanche photodiode is an extension of the basic photodiode structure which allows for internal gain through a process called impact ionization. When a photon creates an electron-hole pair in an APD that is reverse biased below its breakdown voltage, the strong electric field within the device’s multiplication region causes the electron-hole pair to collide with other atoms in the lattice. These collisions cause more electron-hole pairs to be generated which can in turn collide with other atoms, resulting in a cascade effect where a single photon can generate multiple electron-hole pairs. 
 Increasing the electric field strength, either by increasing the bias voltage or adapting the internal device structure, increases the number of internal collisions per incident photon and results in a higher device gain, with a gain of 10−100 times achievable with Silicon APDs.
 
 When the applied bias voltage exceeds the breakdown voltage of an APD the device is said to be operating in Geiger Mode rather than Linear Mode. Due to the intensity of the electric field within the device, impact ionization events are frequent enough to be self-sustaining once a single photon creates an electron-hole pair. Devices intended to operate in this manner are often referred to as single photon detectors as the output becomes quickly saturated once a single photon is detected.
 
-**SPADs**
+## SPADs
 
 A Single Photon Avalanche Diode (SPAD) consists of one or more APDs operating in Geiger Mode with additional protection circuitry to detect a single incident photon on the detector. Unlike when a photon interacts with an APD operating in its Linear Mode, the higher bias voltage causes a full avalanche breakdown, resulting in the output becoming saturated and generating a single output “pulse”. 
 Whilst SPADs can provide a faster response time than conventional APDs, additional quenching
