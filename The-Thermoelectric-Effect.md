@@ -1,20 +1,17 @@
-**Peltier-Seebeck Effect**
+## Peltier-Seebeck Effect
 The Peltier and Seebeck Effects are closely related, and are often referred to as the Peltier-Seebeck Effect.
 Put simply, the Peltier Effect describes how passing a current through a thermocouple junction creates a temperature difference, whilst the Seebeck Effect describes how temperature differences create a voltage.
 
-**Seebeck Coefficients**
-
+## Seebeck Coefficients
 Every material has a defined Seebeck Coefficient, which is a measure of the magnitude of an induced voltage caused by a temperature difference across the material.
 The SI unit is V/K, but these values are typically very small and are instead given in uV/K for convenience.
 
-**Thomson Effect**
-
+## Thomson Effect
 The Thomson Effect is related to the Seebeck Effect and describes how the Seebeck Coefficient of a material changes with temperature.
 
 The Thomson Coefficient is related to the change in Seebeck Coefficient by the Kelvin Relation, which is u = T * dS/dT, where u is the Thomson Coefficient, T is absolute temperature, and dS/dT is the change in Seebeck Coefficient with respect to temperature.
 
-**Thermoelectric Coolers (TECs)**
-
+## Thermoelectric Coolers (TECs)
 A TEC, also referred to as a Peltier module, is a solid-state heat pump consisting of multiple thermocouple junctions that uses the Peltier Effect to transfer heat from the "cold side" to the "hot side".
 These devices can be run bidirectionally, allowing for both heating and cooling of a device to ensure a stable operating temperature.
 A typical module can provide a maximum temperature difference of 50-75 degrees C, but multiple stages can be stacked on top of each other to extend this further, to as much as 150 degrees C.
