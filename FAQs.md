@@ -26,10 +26,8 @@ NOTE: If an answer generates a follow-on question, add this as a new question ra
 
 ### Definitions & Technical Jargon
 
-- Example 1
-  - Answer to Example 1
-- Example 2
-  - Answer to Example 2
+- What's the difference between a multi-chip module (MCM), system-in-package (SiP), and system-on-chip (SoC)?
+  - ...
 
 ### General Circuit Theory & Design
 
